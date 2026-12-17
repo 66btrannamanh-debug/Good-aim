@@ -1,0 +1,9 @@
+{
+  "key.category.aimlock.main": "AimLock",
+  "key.aimlock.pick": "Pick player (middle click)",
+  "key.aimlock.power": "Toggle mod on/off",
+  "key.aimlock.resp_up": "Response +",
+  "key.aimlock.resp_down": "Response -",
+  "key.aimlock.speed_up": "Max speed +",
+  "key.aimlock.speed_down": "Max speed -"
+}

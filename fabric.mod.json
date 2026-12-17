@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "aimlock",
+	"version": "${version}",
+	"name": "AimLock",
+	"description": "Client-side aim assist for singleplayer and private servers.",
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.example.aimlock.AimLockClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
